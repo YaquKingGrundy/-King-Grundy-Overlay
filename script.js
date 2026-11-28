@@ -10,9 +10,19 @@ let timer = setInterval(() => {
     signal.textContent = "● THE CHURCH IS LIVE";
 
     broadcast.classList.add("live-mode");
+    
+setTimeout(() => {
+  broadcast.classList.remove("crimson-surge");
+}, 3000);
+
     return;
   }
     timeLeft = timeLeft - 1;
+  
+if (timeLeft <= 5 && timeLeft > 0) {
+  broadcast.classList.add("crimson-surge");
+}
+
 
     let minutes = Math.floor(timeLeft / 60);
     let seconds = timeLeft % 60;
