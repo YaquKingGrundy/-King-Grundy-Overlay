@@ -1,6 +1,6 @@
 const countdown =
 document.getElementById("countdown");
-let timeLeft = 300;
+let timeLeft = 10;
 
 let timer = setInterval(() => {
   if (timeLeft === 0) {
